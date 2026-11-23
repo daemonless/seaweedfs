@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-16T10:57:47Z",
+  "generated": "2026-11-23T09:15:11Z",
   "image": "seaweedfs",
   "tags": {
     "latest-amd64": {
-      "app_version": "4.54",
+      "app_version": "4.55",
       "arch": "amd64",
-      "generated": "2026-11-16T10:57:08Z",
+      "generated": "2026-11-23T09:12:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -290,7 +290,7 @@
           {
             "name": "cloud.google.com/go/auth",
             "purl": "",
-            "version": "v0.24.1-0.20261001053825-dbc26066f70a"
+            "version": "v0.24.1"
           },
           {
             "name": "cloud.google.com/go/auth/oauth2adapt",
@@ -320,7 +320,7 @@
           {
             "name": "cloud.google.com/go/monitoring",
             "purl": "",
-            "version": "v1.30.0"
+            "version": "v1.31.0"
           },
           {
             "name": "cloud.google.com/go/pubsub",
@@ -335,7 +335,7 @@
           {
             "name": "cloud.google.com/go/storage",
             "purl": "",
-            "version": "v1.67.0"
+            "version": "v1.69.0"
           },
           {
             "name": "filippo.io/edwards25519",
@@ -360,7 +360,7 @@
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/storage/azblob",
             "purl": "",
-            "version": "v1.8.2"
+            "version": "v1.8.3"
           },
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/storage/internal",
@@ -375,22 +375,17 @@
           {
             "name": "github.com/AzureAD/microsoft-authentication-library-for-go",
             "purl": "",
-            "version": "v1.9.0"
-          },
-          {
-            "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp",
-            "purl": "",
-            "version": "v1.38.0"
+            "version": "v1.10.1"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric",
             "purl": "",
-            "version": "v0.61.0"
+            "version": "v0.62.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping",
             "purl": "",
-            "version": "v0.61.0"
+            "version": "v0.62.0"
           },
           {
             "name": "github.com/Jille/raft-grpc-transport",
@@ -465,7 +460,7 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2",
             "purl": "",
-            "version": "v1.47.7"
+            "version": "v1.48.0"
           },
           {
             "name": "github.com/beorn7/perks",
@@ -660,7 +655,7 @@
           {
             "name": "github.com/goccy/go-json",
             "purl": "",
-            "version": "v0.10.6"
+            "version": "v0.11.2"
           },
           {
             "name": "github.com/goccy/go-yaml",
@@ -730,7 +725,7 @@
           {
             "name": "github.com/grpc-ecosystem/grpc-gateway/v2",
             "purl": "",
-            "version": "v2.30.0"
+            "version": "v2.31.0"
           },
           {
             "name": "github.com/hashicorp/errwrap",
@@ -1015,7 +1010,7 @@
           {
             "name": "github.com/pierrec/lz4/v4",
             "purl": "",
-            "version": "v4.1.29"
+            "version": "v4.1.33"
           },
           {
             "name": "github.com/pkg/browser",
@@ -1120,7 +1115,7 @@
           {
             "name": "github.com/seaweedfs/seaweedfs",
             "purl": "",
-            "version": "v0.0.0-20261116053142-5ef99c1d8dbb"
+            "version": "v0.0.0-20261123030105-a98c9e27185c"
           },
           {
             "name": "github.com/shirou/gopsutil/v4",
@@ -1165,7 +1160,7 @@
           {
             "name": "github.com/spiffe/go-spiffe/v2",
             "purl": "",
-            "version": "v2.8.2"
+            "version": "v2.9.0"
           },
           {
             "name": "github.com/stretchr/objx",
@@ -1305,7 +1300,7 @@
           {
             "name": "go.etcd.io/etcd/api/v3",
             "purl": "",
-            "version": "v3.7.1"
+            "version": "v3.7.3"
           },
           {
             "name": "go.etcd.io/etcd/client/pkg/v3",
@@ -1315,7 +1310,7 @@
           {
             "name": "go.etcd.io/etcd/client/v3",
             "purl": "",
-            "version": "v3.7.1"
+            "version": "v3.7.3"
           },
           {
             "name": "go.mongodb.org/mongo-driver",
@@ -1335,17 +1330,17 @@
           {
             "name": "go.opentelemetry.io/contrib/detectors/gcp",
             "purl": "",
-            "version": "v1.46.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
             "purl": "",
-            "version": "v0.71.0"
+            "version": "v0.72.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
             "purl": "",
-            "version": "v0.71.0"
+            "version": "v0.72.0"
           },
           {
             "name": "go.opentelemetry.io/otel",
@@ -1405,7 +1400,7 @@
           {
             "name": "golang.org/x/exp",
             "purl": "",
-            "version": "v0.0.0-20260813180055-c1d0aacb2297"
+            "version": "v0.0.0-20261014143641-f0251eb4aa3e"
           },
           {
             "name": "golang.org/x/image",
@@ -1455,12 +1450,12 @@
           {
             "name": "google.golang.org/genproto",
             "purl": "",
-            "version": "v0.0.0-20261012220534-4341edf3f941"
+            "version": "v0.0.0-20261019180522-ce908d29299b"
           },
           {
             "name": "google.golang.org/genproto/googleapis/api",
             "purl": "",
-            "version": "v0.0.0-20261012220534-4341edf3f941"
+            "version": "v0.0.0-20261019180522-ce908d29299b"
           },
           {
             "name": "google.golang.org/genproto/googleapis/rpc",
@@ -1514,20 +1509,20 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 38,
-        "go": 245,
+        "go": 244,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 283
+        "total": 282
       }
     },
     "pkg-amd64": {
       "app_version": "4.45_3",
       "arch": "amd64",
-      "generated": "2026-11-15T09:10:12Z",
+      "generated": "2026-11-23T09:14:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
