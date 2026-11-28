@@ -22,7 +22,8 @@ SeaweedFS is a fast distributed storage system for blobs, objects, files, and a 
 | Tag | Description | Best For |
 | :--- | :--- | :--- |
 | `latest` | **Upstream Binary**. Built from official release. | Alternative build. |
-| `pkg` / `pkg-latest` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 ## Prerequisites
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
