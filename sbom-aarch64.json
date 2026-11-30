@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-28T22:15:41Z",
+  "generated": "2026-11-30T10:08:57Z",
   "image": "seaweedfs",
   "tags": {
     "latest-aarch64": {
-      "app_version": "4.55",
+      "app_version": "4.56",
       "arch": "aarch64",
-      "generated": "2026-11-28T22:13:16Z",
+      "generated": "2026-11-30T10:06:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -256,6 +256,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "jq",
@@ -274,6 +281,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           }
         ],
         "go": [
@@ -415,7 +429,7 @@
           {
             "name": "github.com/andybalholm/brotli",
             "purl": "",
-            "version": "v1.2.7"
+            "version": "v1.2.8"
           },
           {
             "name": "github.com/antlr4-go/antlr/v4",
@@ -425,7 +439,7 @@
           {
             "name": "github.com/apache/arrow-go/v18",
             "purl": "",
-            "version": "v18.8.0"
+            "version": "v18.9.0"
           },
           {
             "name": "github.com/apache/cassandra-gocql-driver/v2",
@@ -440,7 +454,7 @@
           {
             "name": "github.com/apache/thrift",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "github.com/arangodb/go-driver",
@@ -461,6 +475,91 @@
             "name": "github.com/aws/aws-sdk-go-v2",
             "purl": "",
             "version": "v1.48.0"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream",
+            "purl": "",
+            "version": "v1.7.27"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/config",
+            "purl": "",
+            "version": "v1.33.9"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/credentials",
+            "purl": "",
+            "version": "v1.20.9"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
+            "purl": "",
+            "version": "v1.20.3"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
+            "purl": "",
+            "version": "v1.5.12"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
+            "purl": "",
+            "version": "v2.8.12"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
+            "purl": "",
+            "version": "v1.5.12"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
+            "purl": "",
+            "version": "v1.13.25"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/internal/checksum",
+            "purl": "",
+            "version": "v1.11.13"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
+            "purl": "",
+            "version": "v1.14.12"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/internal/s3shared",
+            "purl": "",
+            "version": "v1.20.12"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/s3",
+            "purl": "",
+            "version": "v1.114.10"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/signin",
+            "purl": "",
+            "version": "v1.10.4"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/sso",
+            "purl": "",
+            "version": "v1.38.4"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/ssooidc",
+            "purl": "",
+            "version": "v1.43.4"
+          },
+          {
+            "name": "github.com/aws/aws-sdk-go-v2/service/sts",
+            "purl": "",
+            "version": "v1.51.6"
+          },
+          {
+            "name": "github.com/aws/smithy-go",
+            "purl": "",
+            "version": "v1.28.9"
           },
           {
             "name": "github.com/beorn7/perks",
@@ -655,7 +754,7 @@
           {
             "name": "github.com/goccy/go-json",
             "purl": "",
-            "version": "v0.11.2"
+            "version": "v0.12.0"
           },
           {
             "name": "github.com/goccy/go-yaml",
@@ -895,7 +994,7 @@
           {
             "name": "github.com/klauspost/cpuid/v2",
             "purl": "",
-            "version": "v2.4.0"
+            "version": "v2.4.2"
           },
           {
             "name": "github.com/klauspost/reedsolomon",
@@ -1100,7 +1199,7 @@
           {
             "name": "github.com/seaweedfs/go-fuse/v2",
             "purl": "",
-            "version": "v2.9.4"
+            "version": "v2.9.5"
           },
           {
             "name": "github.com/seaweedfs/goexif",
@@ -1115,7 +1214,7 @@
           {
             "name": "github.com/seaweedfs/seaweedfs",
             "purl": "",
-            "version": "v0.0.0-20261123030105-a98c9e27185c"
+            "version": "v0.0.0-20261130024957-604d39101239"
           },
           {
             "name": "github.com/shirou/gopsutil/v4",
@@ -1305,7 +1404,7 @@
           {
             "name": "go.etcd.io/etcd/client/pkg/v3",
             "purl": "",
-            "version": "v3.7.3"
+            "version": "v3.7.4"
           },
           {
             "name": "go.etcd.io/etcd/client/v3",
@@ -1420,17 +1519,17 @@
           {
             "name": "golang.org/x/sync",
             "purl": "",
-            "version": "v0.24.0"
+            "version": "v0.25.0"
           },
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.49.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.47.0"
+            "version": "v0.48.0"
           },
           {
             "name": "golang.org/x/text",
@@ -1508,21 +1607,21 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 38,
-        "go": 244,
+        "freebsd": 40,
+        "go": 261,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 282
+        "total": 301
       }
     },
     "pkg-aarch64": {
       "app_version": "4.45_3",
       "arch": "aarch64",
-      "generated": "2026-11-28T22:13:20Z",
+      "generated": "2026-11-30T10:06:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1773,6 +1872,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "jq",
@@ -1791,6 +1897,13 @@
             ],
             "name": "pkg",
             "version": "2.9.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -3747,7 +3860,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 39,
+        "freebsd": 41,
         "go": 387,
         "java": 0,
         "node": 0,
@@ -3755,13 +3868,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 426
+        "total": 428
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "4.53",
       "arch": "aarch64",
-      "generated": "2026-11-28T22:13:24Z",
+      "generated": "2026-11-30T10:06:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4008,7 +4121,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -4030,6 +4150,13 @@
             ],
             "name": "pkg",
             "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -5956,7 +6083,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 39,
+        "freebsd": 41,
         "go": 381,
         "java": 0,
         "node": 0,
@@ -5964,7 +6091,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 420
+        "total": 422
       }
     }
   }
