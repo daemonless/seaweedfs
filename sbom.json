@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T10:27:15Z",
+  "generated": "2026-12-08T10:47:36Z",
   "image": "seaweedfs",
   "tags": {
     "latest-amd64": {
-      "app_version": "4.56",
+      "app_version": "4.57",
       "arch": "amd64",
-      "generated": "2026-11-30T09:41:26Z",
+      "generated": "2026-12-08T10:46:56Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.2"
+            "version": "0.1.3"
           }
         ],
         "go": [
@@ -407,6 +407,11 @@
             "version": "v1.6.1"
           },
           {
+            "name": "github.com/KimMachineGun/automemlimit",
+            "purl": "",
+            "version": "v1.0.2"
+          },
+          {
             "name": "github.com/RoaringBitmap/roaring/v2",
             "purl": "",
             "version": "v2.26.0"
@@ -429,7 +434,7 @@
           {
             "name": "github.com/andybalholm/brotli",
             "purl": "",
-            "version": "v1.2.8"
+            "version": "v1.3.0"
           },
           {
             "name": "github.com/antlr4-go/antlr/v4",
@@ -474,12 +479,12 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2",
             "purl": "",
-            "version": "v1.48.0"
+            "version": "v1.49.0"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream",
             "purl": "",
-            "version": "v1.7.27"
+            "version": "v1.7.29"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/config",
@@ -499,42 +504,42 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
             "purl": "",
-            "version": "v1.5.12"
+            "version": "v1.5.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
             "purl": "",
-            "version": "v2.8.12"
+            "version": "v2.8.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
             "purl": "",
-            "version": "v1.5.12"
+            "version": "v1.5.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
             "purl": "",
-            "version": "v1.13.25"
+            "version": "v1.13.27"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/checksum",
             "purl": "",
-            "version": "v1.11.13"
+            "version": "v1.11.16"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
             "purl": "",
-            "version": "v1.14.12"
+            "version": "v1.14.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/s3shared",
             "purl": "",
-            "version": "v1.20.12"
+            "version": "v1.20.15"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/s3",
             "purl": "",
-            "version": "v1.114.10"
+            "version": "v1.117.1"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/signin",
@@ -559,7 +564,7 @@
           {
             "name": "github.com/aws/smithy-go",
             "purl": "",
-            "version": "v1.28.9"
+            "version": "v1.28.11"
           },
           {
             "name": "github.com/beorn7/perks",
@@ -934,12 +939,12 @@
           {
             "name": "github.com/jackc/pgx/v5",
             "purl": "",
-            "version": "v5.10.0"
+            "version": "v5.13.0"
           },
           {
             "name": "github.com/jackc/puddle/v2",
             "purl": "",
-            "version": "v2.2.2"
+            "version": "v2.2.3"
           },
           {
             "name": "github.com/jcmturner/aescts/v2",
@@ -969,7 +974,7 @@
           {
             "name": "github.com/jhump/protoreflect",
             "purl": "",
-            "version": "v1.18.1"
+            "version": "v1.19.0"
           },
           {
             "name": "github.com/jhump/protoreflect/v2",
@@ -989,7 +994,7 @@
           {
             "name": "github.com/klauspost/compress",
             "purl": "",
-            "version": "v1.20.3"
+            "version": "v1.20.5"
           },
           {
             "name": "github.com/klauspost/cpuid/v2",
@@ -1079,17 +1084,22 @@
           {
             "name": "github.com/parquet-go/bitpack",
             "purl": "",
-            "version": "v1.0.0"
+            "version": "v1.1.1"
           },
           {
             "name": "github.com/parquet-go/jsonlite",
             "purl": "",
-            "version": "v1.0.0"
+            "version": "v1.5.7"
           },
           {
             "name": "github.com/parquet-go/parquet-go",
             "purl": "",
-            "version": "v0.32.0"
+            "version": "v0.33.0"
+          },
+          {
+            "name": "github.com/pbnjay/memory",
+            "purl": "",
+            "version": "v0.0.0-20210728143218-7b4eea64cf58"
           },
           {
             "name": "github.com/pelletier/go-toml/v2",
@@ -1199,7 +1209,7 @@
           {
             "name": "github.com/seaweedfs/go-fuse/v2",
             "purl": "",
-            "version": "v2.9.5"
+            "version": "v2.9.6"
           },
           {
             "name": "github.com/seaweedfs/goexif",
@@ -1214,7 +1224,7 @@
           {
             "name": "github.com/seaweedfs/seaweedfs",
             "purl": "",
-            "version": "v0.0.0-20261130024957-604d39101239"
+            "version": "v0.0.0-20261207200242-7ccf7edddc94"
           },
           {
             "name": "github.com/shirou/gopsutil/v4",
@@ -1414,7 +1424,7 @@
           {
             "name": "go.mongodb.org/mongo-driver",
             "purl": "",
-            "version": "v1.17.9"
+            "version": "v1.17.10"
           },
           {
             "name": "go.opencensus.io",
@@ -1514,7 +1524,7 @@
           {
             "name": "golang.org/x/oauth2",
             "purl": "",
-            "version": "v0.37.0"
+            "version": "v0.38.0"
           },
           {
             "name": "golang.org/x/sync",
@@ -1608,14 +1618,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 40,
-        "go": 261,
+        "go": 263,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 301
+        "total": 303
       }
     },
     "pkg-amd64": {

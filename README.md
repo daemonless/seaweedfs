@@ -18,14 +18,8 @@ SeaweedFS is a fast distributed storage system for blobs, objects, files, and a 
 | **Source** | [https://github.com/seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) |
 | **Website** | [https://seaweedfs.com/](https://seaweedfs.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Alternative build. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -124,6 +118,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **SeaweedFS** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install seaweedfs
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -177,6 +179,13 @@ Open `http://<server>:8333` from another machine (the server's own browser can't
 | `8333` | TCP | S3 API |
 | `9333` | TCP | Master UI / API |
 | `8888` | TCP | Filer UI / API |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Alternative build. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
