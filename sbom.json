@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:37:43Z",
+  "generated": "2026-12-13T23:08:22Z",
   "image": "seaweedfs",
   "tags": {
     "latest-amd64": {
@@ -3882,9 +3882,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "4.55",
+      "app_version": "4.55_1",
       "arch": "amd64",
-      "generated": "2026-12-01T10:26:38Z",
+      "generated": "2026-12-13T23:07:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3949,7 +3949,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4068,7 +4068,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4089,7 +4089,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -4145,14 +4145,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -4173,7 +4173,7 @@
               "APACHE20"
             ],
             "name": "seaweedfs",
-            "version": "4.55"
+            "version": "4.55_1"
           }
         ],
         "go": [
@@ -6045,7 +6045,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "storj.io/common",
