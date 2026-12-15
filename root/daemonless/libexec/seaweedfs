@@ -3,6 +3,7 @@
 # Role via SEAWEEDFS_MODE (default: server). Mirrors upstream role defaults.
 # TOML config + s3.json live in /config (-config_dir); bulk data in /data (-dir).
 
+export HOME=/config
 MODE="${SEAWEEDFS_MODE:-server}"
 
 # S3 identities config, only if the user supplied one (else S3 is anonymous allow-all).
