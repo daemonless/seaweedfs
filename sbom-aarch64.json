@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T10:16:31Z",
+  "generated": "2026-12-15T12:17:33Z",
   "image": "seaweedfs",
   "tags": {
     "latest-aarch64": {
       "app_version": "4.58",
       "arch": "aarch64",
-      "generated": "2026-12-15T10:13:28Z",
+      "generated": "2026-12-15T12:14:09Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1631,7 +1631,7 @@
     "pkg-aarch64": {
       "app_version": "4.45_3",
       "arch": "aarch64",
-      "generated": "2026-12-15T10:13:33Z",
+      "generated": "2026-12-15T12:14:14Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3884,7 +3884,7 @@
     "pkg-latest-aarch64": {
       "app_version": "4.55",
       "arch": "aarch64",
-      "generated": "2026-12-15T10:13:38Z",
+      "generated": "2026-12-15T12:14:19Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
