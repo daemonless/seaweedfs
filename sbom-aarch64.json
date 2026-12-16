@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-15T12:17:33Z",
+  "generated": "2026-12-16T12:48:57Z",
   "image": "seaweedfs",
   "tags": {
     "latest-aarch64": {
       "app_version": "4.58",
       "arch": "aarch64",
-      "generated": "2026-12-15T12:14:09Z",
+      "generated": "2026-12-16T12:45:44Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1629,9 +1629,9 @@
       }
     },
     "pkg-aarch64": {
-      "app_version": "4.45_3",
+      "app_version": "4.45_4",
       "arch": "aarch64",
-      "generated": "2026-12-15T12:14:14Z",
+      "generated": "2026-12-16T12:45:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1920,7 +1920,7 @@
               "APACHE20"
             ],
             "name": "seaweedfs",
-            "version": "4.45_3"
+            "version": "4.45_4"
           }
         ],
         "go": [
@@ -3827,7 +3827,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "storj.io/common",
@@ -3884,7 +3884,7 @@
     "pkg-latest-aarch64": {
       "app_version": "4.55",
       "arch": "aarch64",
-      "generated": "2026-12-15T12:14:19Z",
+      "generated": "2026-12-16T12:45:52Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
