@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T11:51:21Z",
+  "generated": "2026-12-21T09:34:45Z",
   "image": "seaweedfs",
   "tags": {
     "latest-aarch64": {
-      "app_version": "4.58",
+      "app_version": "4.59",
       "arch": "aarch64",
-      "generated": "2026-12-19T11:48:36Z",
+      "generated": "2026-12-21T09:28:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -349,7 +349,7 @@
           {
             "name": "cloud.google.com/go/storage",
             "purl": "",
-            "version": "v1.69.0"
+            "version": "v1.71.1"
           },
           {
             "name": "filippo.io/edwards25519",
@@ -394,12 +394,12 @@
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.63.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping",
             "purl": "",
-            "version": "v0.62.0"
+            "version": "v0.63.0"
           },
           {
             "name": "github.com/Jille/raft-grpc-transport",
@@ -1224,7 +1224,7 @@
           {
             "name": "github.com/seaweedfs/seaweedfs",
             "purl": "",
-            "version": "v0.0.0-20261214212119-de24ffb097c8"
+            "version": "v0.0.0-20261221053805-60e76eee9075"
           },
           {
             "name": "github.com/shirou/gopsutil/v4",
@@ -1355,11 +1355,6 @@
             "name": "github.com/tylertreat/BoomFilters",
             "purl": "",
             "version": "v0.0.0-20210315201527-1a82519a3e43"
-          },
-          {
-            "name": "github.com/valyala/bytebufferpool",
-            "purl": "",
-            "version": "v1.0.0"
           },
           {
             "name": "github.com/viant/ptrie",
@@ -1504,7 +1499,7 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.59.0"
+            "version": "v0.61.0"
           },
           {
             "name": "golang.org/x/exp",
@@ -1519,7 +1514,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.63.0"
+            "version": "v0.65.0"
           },
           {
             "name": "golang.org/x/oauth2",
@@ -1544,7 +1539,7 @@
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.45.0"
           },
           {
             "name": "golang.org/x/time",
@@ -1618,20 +1613,20 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 40,
-        "go": 263,
+        "go": 262,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 303
+        "total": 302
       }
     },
     "pkg-aarch64": {
       "app_version": "4.45_4",
       "arch": "aarch64",
-      "generated": "2026-12-19T11:48:40Z",
+      "generated": "2026-12-21T09:29:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3884,7 +3879,7 @@
     "pkg-latest-aarch64": {
       "app_version": "4.55_1",
       "arch": "aarch64",
-      "generated": "2026-12-19T11:48:45Z",
+      "generated": "2026-12-21T09:30:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
