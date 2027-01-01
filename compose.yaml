@@ -3,7 +3,7 @@ name: seaweedfs
 x-daemonless:
   title: "SeaweedFS"
   icon: ":material-database:"  # https://pictogrammers.com/library/mdi/
-  category: "Network"
+  category: "Storage & Backup"
   description: "SeaweedFS is a fast distributed storage system for blobs, objects, files, and a data lake, scaling to billions of files. It provides an S3 API, POSIX FUSE mount, WebDAV, and a Filer with cross-cluster active-active replication."
   upstream_url: "https://github.com/seaweedfs/seaweedfs"
   web_url: "https://seaweedfs.com/"
